@@ -27,8 +27,7 @@
     <meta content="The 5th Solid Symposium (SoSy 27) brings the Solid decentralised-data community to the University of St.Gallen, Switzerland, on 10–12 May 2027, opening with a public Solid Open Day on digital sovereignty." name="twitter:description" />
     <meta content="https://sosy2027.org/assets/square-aerial.jpeg" name="twitter:image" />
 
-    <link href="assets/solid-logo.svg" rel="icon" type="image/svg+xml" />
-    <link href="/favicon.ico" rel="icon" sizes="48x48" type="image/x-icon" />
+    <link href="/favicon.ico" rel="icon" sizes="256x256" type="image/x-icon" />
     <link href="assets/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180" />
     <link as="image" href="assets/square-aerial.jpeg" rel="preload" />
     <script defer="" src="scripts/signup.js"></script>
@@ -150,8 +149,11 @@
       color: var(--sosy-fg)
     }
 
-    .brand-mark { width: 30px; height: 30px; display: block }
-    .brand-mark img { width: 100%; height: 100% }
+    .brand-mark { height: 30px; display: block }
+    .brand-mark img { height: 100%; width: auto; display: block }
+    /* the SoSy 27 mark: purple on light, with the white Saentis in dark mode */
+    .brand-mark .dark, [data-mode="dark"] .brand-mark .light { display: none }
+    [data-mode="dark"] .brand-mark .dark { display: block }
 
     .nav-cta, .signup-choice button, .signup-pane .pane-actions button {
       font: inherit;
@@ -1437,7 +1439,7 @@
   </head>
   <body about="" class="sosy" id="home" prefix="rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns# rdfs: http://www.w3.org/2000/01/rdf-schema# owl: http://www.w3.org/2002/07/owl# xsd: http://www.w3.org/2001/XMLSchema# rdfa: http://www.w3.org/ns/rdfa# dcterms: http://purl.org/dc/terms/ dctypes: http://purl.org/dc/dcmitype/ foaf: http://xmlns.com/foaf/0.1/ pimspace: http://www.w3.org/ns/pim/space# skos: http://www.w3.org/2004/02/skos/core# prov: http://www.w3.org/ns/prov# mem: http://mementoweb.org/ns# qb: http://purl.org/linked-data/cube# schema: http://schema.org/ void: http://rdfs.org/ns/void# rsa: http://www.w3.org/ns/auth/rsa# cert: http://www.w3.org/ns/auth/cert# wgs: http://www.w3.org/2003/01/geo/wgs84_pos# bibo: http://purl.org/ontology/bibo/ sioc: http://rdfs.org/sioc/ns# doap: http://usefulinc.com/ns/doap# dbr: http://dbpedia.org/resource/ dbp: http://dbpedia.org/property/ sio: http://semanticscience.org/resource/ opmw: http://www.opmw.org/ontology/ deo: http://purl.org/spar/deo/ doco: http://purl.org/spar/doco/ cito: http://purl.org/spar/cito/ fabio: http://purl.org/spar/fabio/ oa: http://www.w3.org/ns/oa# as: https://www.w3.org/ns/activitystreams# ldp: http://www.w3.org/ns/ldp# solid: http://www.w3.org/ns/solid/terms# acl: http://www.w3.org/ns/auth/acl# earl: http://www.w3.org/ns/earl# spec: http://www.w3.org/ns/spec# odrl: http://www.w3.org/ns/odrl/2/ dio: https://w3id.org/dio# rel: https://www.w3.org/ns/iana/link-relations/relation#" typeof="schema:CreativeWork schema:Event prov:Entity">
     <nav class="nav">
-      <div class="container nav-inner"><a class="brand" href="#top"><span class="brand-mark"><img alt="Solid logo" src="assets/solid-logo.svg" /></span>SoSy 27</a> <button aria-controls="nav-menu" aria-expanded="false" aria-label="Menu" class="nav-toggle" type="button"><svg aria-hidden="true" height="24" viewBox="0 0 24 24" width="24"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" /></svg></button>
+      <div class="container nav-inner"><a class="brand" href="#top"><span class="brand-mark"><img alt="" class="light" src="assets/sosy27-logo-SAE-standalone-light.svg" /><img alt="" class="dark" src="assets/sosy27-logo-SAE-standalone-navy.svg" /></span>SoSy 27</a> <button aria-controls="nav-menu" aria-expanded="false" aria-label="Menu" class="nav-toggle" type="button"><svg aria-hidden="true" height="24" viewBox="0 0 24 24" width="24"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" /></svg></button>
         <div class="nav-menu" id="nav-menu">
           <details name="nav"><summary>Call for Participation</summary>
             <div class="nav-sub"><a href="#call-for-sessions">Call for Sessions</a> <a href="#dates">Key dates</a></div>
@@ -1822,7 +1824,7 @@
     </main>
     <footer>
       <div class="container foot">
-        <div class="foot-brand"><span class="brand-mark"><img alt="" src="assets/solid-logo.svg" /></span> SoSy 27 </div>
+        <div class="foot-brand"><span class="brand-mark"><img alt="" class="light" src="assets/sosy27-logo-SAE-standalone-light.svg" /><img alt="" class="dark" src="assets/sosy27-logo-SAE-standalone-navy.svg" /></span> SoSy 27 </div>
         <div class="links">
           <div class="past-editions"><button aria-haspopup="true" class="past-trigger" type="button">Past editions <span aria-hidden="true">▾</span></button>
             <div class="past-menu"><a href="https://sosy2026.eu/" rel="noopener" target="_blank">SoSy 26</a> <a href="https://sosy2025.eu/" rel="noopener" target="_blank">SoSy 25</a> <a href="https://events.vito.be/sosy2024" rel="noopener" target="_blank">SoSy 24</a> <a href="https://solid.ti.rw.fau.de/public/2023/solid-symposium/" rel="noopener" target="_blank">SoSy 23</a></div>
