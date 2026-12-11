@@ -92,6 +92,7 @@ are fixed as each call is published.
 
 - Muze (https://www.muze.nl/) — creative web builders from the Netherlands
 - Informatik Stiftung Schweiz / Swiss Informatics Foundation (https://www.informatics-foundation.ch/)
+- University of St.Gallen (https://www.unisg.ch/) — the host university
 
 Organisations interested in sponsoring can write to sosy@unisg.ch.
 
