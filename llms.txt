@@ -91,6 +91,7 @@ are fixed as each call is published.
 ## Sponsors
 
 - Muze (https://www.muze.nl/) — creative web builders from the Netherlands
+- Informatik Stiftung Schweiz / Swiss Informatics Foundation (https://www.informatics-foundation.ch/)
 
 Organisations interested in sponsoring can write to sosy@unisg.ch.
 
