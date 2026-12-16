@@ -23,7 +23,7 @@
 
 /* Surfaces: put .sosy-plain, .sosy-grey or .sosy-accent on any section or slide. */
 :root, .sosy-plain {
-  --sosy-bg: #ffffff; --sosy-fg: var(--sosy-navy); --sosy-body: #333333; --sosy-quiet: #666666;
+  --sosy-bg: #ffffff; --sosy-fg: var(--sosy-navy); --sosy-body: #333333; --sosy-quiet: #666666; --sosy-very-quiet: #999999;
   --sosy-divider: #dddddd; --sosy-line: var(--sosy-navy);
   --sosy-hl: var(--sosy-purple); --sosy-hlbg: transparent; --sosy-hl-pad: 0;
   --sosy-label: var(--sosy-purple); /* labels and big figures: accent text with no background */
@@ -35,7 +35,7 @@
   --sosy-icon-body: var(--sosy-purple); --sosy-icon-fold: #4f2bbf; /* icons: body, fold and dot shade */
 }
 .sosy-grey {
-  --sosy-bg: #f4f4f4; --sosy-fg: var(--sosy-navy); --sosy-body: #333333; --sosy-quiet: #666666;
+  --sosy-bg: #f4f4f4; --sosy-fg: var(--sosy-navy); --sosy-body: #333333; --sosy-quiet: #666666; --sosy-very-quiet: #999999;
   --sosy-divider: #dddddd; --sosy-line: var(--sosy-navy);
   --sosy-hl: var(--sosy-purple-strong); --sosy-hlbg: transparent; --sosy-hl-pad: 0;
   --sosy-label: var(--sosy-purple-strong);
@@ -47,7 +47,7 @@
   --sosy-icon-body: var(--sosy-purple); --sosy-icon-fold: #4f2bbf;
 }
 .sosy-accent {
-  --sosy-bg: var(--sosy-purple); --sosy-fg: #ffffff; --sosy-body: #ffffff; --sosy-quiet: #ffffff;
+  --sosy-bg: var(--sosy-purple); --sosy-fg: #ffffff; --sosy-body: #ffffff; --sosy-quiet: #ffffff; --sosy-very-quiet: #b9a2ff;
   --sosy-divider: #b9a2ff; --sosy-line: #ffffff;
   --sosy-hl: var(--sosy-purple); --sosy-hlbg: #ffffff; --sosy-hl-pad: .12em;
   --sosy-label: #ffffff;
@@ -61,7 +61,7 @@
 
 /* Dark mode: websites set data-mode="dark" on <html>, Slidev sets class="dark". */
 :is([data-mode="dark"], .dark), :is([data-mode="dark"], .dark) .sosy-plain {
-  --sosy-bg: #121212; --sosy-fg: #ededed; --sosy-body: #dadada; --sosy-quiet: #bdbdbd;
+  --sosy-bg: #121212; --sosy-fg: #ededed; --sosy-body: #dadada; --sosy-quiet: #bdbdbd; --sosy-very-quiet: #777777;
   --sosy-divider: #2e2e2e; --sosy-line: #ededed;
   --sosy-hl: var(--sosy-purple-light); --sosy-label: var(--sosy-purple-light);
   --sosy-panel: #1a1a1a; --sosy-panel-fg: #ededed; --sosy-panel-body: #dadada; --sosy-panel-quiet: #bdbdbd;
@@ -69,7 +69,7 @@
   --sosy-icon-body: var(--sosy-purple-light); --sosy-icon-fold: var(--sosy-purple-strong);
 }
 :is([data-mode="dark"], .dark) .sosy-grey {
-  --sosy-bg: #1a1a1a; --sosy-fg: #ededed; --sosy-body: #dadada; --sosy-quiet: #bdbdbd;
+  --sosy-bg: #1a1a1a; --sosy-fg: #ededed; --sosy-body: #dadada; --sosy-quiet: #bdbdbd; --sosy-very-quiet: #777777;
   --sosy-divider: #2e2e2e; --sosy-line: #ededed;
   --sosy-hl: var(--sosy-purple-light); --sosy-label: var(--sosy-purple-light);
   --sosy-panel: #121212; --sosy-panel-fg: #ededed; --sosy-panel-body: #dadada; --sosy-panel-quiet: #bdbdbd;

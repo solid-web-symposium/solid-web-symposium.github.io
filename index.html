@@ -416,6 +416,8 @@
       line-height: 1.3
     }
 
+    .facts li.past .k, .facts li.past .v-val { color: var(--sosy-very-quiet); text-decoration: line-through; font-weight: 400 }
+
     /* programme: days as panels, the open day on the purple panel */
     .days {
       list-style: none;
@@ -1730,6 +1732,8 @@
               <h2>Key <span class="hl">dates</span></h2>
             </div>
             <ul class="facts reveal in">
+              <li class="past"><span class="k">1 Dec 2026</span><span class="v-val">Session proposal deadline (AoE)</span></li>
+              <li class="past"><span class="k">4 Dec 2026</span><span class="v-val">Session notifications, at the latest</span></li>
               <li><span class="k">Now</span><span class="v-val"><a href="#call-for-papers">Call for Papers</a> <span class="tag now">Open</span></span></li>
               <li><span class="k">Now</span><span class="v-val"><a href="#applications-of-solid">Applications of Solid</a> proposals <span class="tag now">Open</span></span></li>
               <li><span class="k">Dec 2026</span><span class="v-val">Call for posters and demos opens</span></li>
@@ -1741,8 +1745,7 @@
               <li><span class="k">12 Apr 2027</span><span class="v-val">Camera-ready papers due</span></li>
               <li><span class="k">10–12 May 2027</span><span class="v-val">Solid Symposium 2027</span></li>
             </ul>
-            <p class="dates-note reveal in">Paper and Applications of Solid dates are fixed; the Call for Sessions
-            closed on 1 December 2026. Each session sets its own dates on its microsite. Poster and registration
+            <p class="dates-note reveal in">Paper and Applications of Solid dates are fixed. Each session sets its own dates on its microsite. Poster and registration
             dates are indicative — <a href="#signup">subscribe to the newsletter</a> to be told when the call for
             posters and demos opens.</p>
           </div>
