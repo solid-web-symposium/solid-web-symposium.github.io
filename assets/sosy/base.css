@@ -1,7 +1,7 @@
 /* Typography and marks for markdown and plain HTML, from the FuSo deck. Plain CSS; needs tokens.css.
    Components style themselves with StyleX; this file covers what markdown produces. */
 
-.sosy-plain, .sosy-grey, .sosy-accent {
+.sosy-plain, .sosy-grey, .sosy-accent, .sosy-zebra > section:nth-of-type(even):not(.sosy-accent) {
   background: var(--sosy-bg);
   color: var(--sosy-fg);
 }

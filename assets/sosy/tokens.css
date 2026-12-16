@@ -21,7 +21,8 @@
      `scale` in tokens.stylex.ts, with a theme per slide and canvas format in components/styles.ts. */
 }
 
-/* Surfaces: put .sosy-plain, .sosy-grey or .sosy-accent on any section or slide. */
+/* Surfaces: put .sosy-plain, .sosy-grey or .sosy-accent on any section or slide.
+   Put .sosy-zebra on a container to make every second section in it grey; accent sections keep their colour. */
 :root, .sosy-plain {
   --sosy-bg: #ffffff; --sosy-fg: var(--sosy-navy); --sosy-body: #333333; --sosy-quiet: #666666; --sosy-very-quiet: #999999;
   --sosy-divider: #dddddd; --sosy-line: var(--sosy-navy);
@@ -34,7 +35,7 @@
   --sosy-wm: #e7dfff;
   --sosy-icon-body: var(--sosy-purple); --sosy-icon-fold: #4f2bbf; /* icons: body, fold and dot shade */
 }
-.sosy-grey {
+.sosy-grey, .sosy-zebra > section:nth-of-type(even):not(.sosy-accent) {
   --sosy-bg: #f4f4f4; --sosy-fg: var(--sosy-navy); --sosy-body: #333333; --sosy-quiet: #666666; --sosy-very-quiet: #999999;
   --sosy-divider: #dddddd; --sosy-line: var(--sosy-navy);
   --sosy-hl: var(--sosy-purple-strong); --sosy-hlbg: transparent; --sosy-hl-pad: 0;
@@ -68,7 +69,7 @@
   --sosy-wm: #4c3294;
   --sosy-icon-body: var(--sosy-purple-light); --sosy-icon-fold: var(--sosy-purple-strong);
 }
-:is([data-mode="dark"], .dark) .sosy-grey {
+:is([data-mode="dark"], .dark) :is(.sosy-grey, .sosy-zebra > section:nth-of-type(even):not(.sosy-accent)) {
   --sosy-bg: #1a1a1a; --sosy-fg: #ededed; --sosy-body: #dadada; --sosy-quiet: #bdbdbd; --sosy-very-quiet: #777777;
   --sosy-divider: #2e2e2e; --sosy-line: #ededed;
   --sosy-hl: var(--sosy-purple-light); --sosy-label: var(--sosy-purple-light);

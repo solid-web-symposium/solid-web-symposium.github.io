@@ -534,7 +534,6 @@
     .call-topics { margin-top: calc(4 * var(--sosy-u)) }
 
     /* sessions: accepted sessions as panels under the three days; microsite links appear as they go live */
-    .sessions { margin-top: calc(10 * var(--sosy-u)) }
     .session-list {
       list-style: none;
       padding: 0;
@@ -1528,10 +1527,11 @@
     <nav class="nav">
       <div class="container nav-inner"><a class="brand" href="#top"><span class="brand-mark"><img alt="" class="light" src="assets/sosy27-logo-SAE-standalone-light.svg" /><img alt="" class="dark" src="assets/sosy27-logo-SAE-standalone-navy.svg" /></span>SoSy 27</a> <button aria-controls="nav-menu" aria-expanded="false" aria-label="Menu" class="nav-toggle" type="button"><svg aria-hidden="true" height="24" viewBox="0 0 24 24" width="24"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" /></svg></button>
         <div class="nav-menu" id="nav-menu">
+          <a href="#programme">Programme</a>
           <details name="nav"><summary>Call for Participation</summary>
-            <div class="nav-sub"><a href="#call-for-papers">Call for Papers</a> <a href="#sessions">Sessions</a> <a href="#applications-of-solid">Applications of Solid</a> <a href="#dates">Key dates</a></div>
+            <div class="nav-sub"><a href="#sessions">Sessions</a> <a href="#applications-of-solid">Applications of Solid</a> <a href="#call-for-papers">Call for Papers</a> <a href="#dates">Key dates</a></div>
           </details>
-          <a href="#programme">Programme</a> <a href="#sponsors">Sponsors</a> <a href="#faq">FAQ</a> <a href="#organisers">Organisers</a>
+          <a href="#sponsors">Sponsors</a> <a href="#faq">FAQ</a> <a href="#organisers">Organisers</a>
         </div>
         <a class="nav-cta" href="#signup">Stay updated</a></div>
     </nav>
@@ -1549,7 +1549,7 @@
       }
     </script>
     <main>
-      <article about="" typeof="schema:Article schema:Event">
+      <article about="" class="sosy-zebra" typeof="schema:Article schema:Event">
         <div aria-hidden="true" class="rdfa-meta" rel="schema:superEvent" resource="#solid-symposium-series"><span about="#solid-symposium-series" typeof="schema:Event"><span property="schema:name">Solid Symposium</span> <span rel="schema:subEvent" resource="https://sosy2026.eu/"></span> <span rel="schema:subEvent" resource="https://sosy2025.eu/"></span> <span rel="schema:subEvent" resource="https://events.vito.be/sosy2024"></span> <span rel="schema:subEvent" resource="https://solid.ti.rw.fau.de/public/2023/solid-symposium/"></span></span></div>
         <div aria-hidden="true" class="rdfa-meta" rel="schema:organizer" resource="#orga-committee"><span about="#orga-committee" typeof="schema:Organization foaf:Organization"><span property="schema:name foaf:name" xml:lang="en-us">Solid Symposium 2027 Organisation Committee</span> <span rel="foaf:member schema:member" resource="https://jangrau13.solidcommunity.net/profile/card#me"><span about="https://jangrau13.solidcommunity.net/profile/card#me" typeof="foaf:Person schema:Person"></span></span> <span rel="schema:contactPoint"><span typeof="schema:ContactPoint"><a href="mailto:sosy@unisg.ch" property="schema:email">sosy@unisg.ch</a></span></span></span></div>
         <div aria-hidden="true" class="rdfa-meta" rel="schema:organizer" resource="https://futuresociety.ch/#organization"><span about="https://futuresociety.ch/#organization" typeof="schema:Organization foaf:Organization"><span property="schema:name foaf:name" xml:lang="en">Future Society Hub (FuSo)</span> <span content="FuSo" property="schema:alternateName"></span> <span rel="schema:url" resource="https://futuresociety.ch/"></span></span></div>
@@ -1586,7 +1586,7 @@
             </ul>
           </div>
         </section>
-        <section class="programme sosy-grey" id="programme" inlist="" rel="schema:hasPart" resource="#programme">
+        <section class="programme" id="programme" inlist="" rel="schema:hasPart" resource="#programme">
           <div class="container">
             <div class="section-head reveal in">
               <h2 property="schema:name">Your three days in <span class="hl">St.Gallen</span></h2>
@@ -1639,35 +1639,37 @@
                 </ul>
               </li>
             </ol>
-            <div class="sessions" id="sessions"><span id="call-for-sessions"></span>
-              <div class="section-head reveal in">
-                <h2>Community <span class="hl">sessions</span> <span class="tag">Call closed</span></h2>
-                <p>The sessions below run on 11 and 12 May 2027, alongside the paper track. Each session runs its own call for contributions
-                on its own microsite, and we will link them here as they go live.</p>
-              </div>
-              <ul class="session-list reveal in">
-              <li class="session"><h3>Privacy</h3><span class="session-soon">Microsite coming soon</span></li>
-              <li class="session"><h3>Sovereignty</h3><span class="session-soon">Microsite coming soon</span></li>
-              <li class="session"><h3>Business Models</h3><span class="session-soon">Microsite coming soon</span></li>
-              <li class="session"><h3>Agents on Solid</h3><span class="session-soon">Microsite coming soon</span></li>
-              <li class="session"><h3>Law and Policy</h3><span class="session-soon">Microsite coming soon</span></li>
-              <li class="session"><h3>Solid User Experience</h3><span class="session-soon">Microsite coming soon</span></li>
-              <li class="session featured" id="applications-of-solid"><span class="tag now">Open for proposals</span><h3>Applications of Solid</h3>
-                <p>Live demos of applications built on Solid. We welcome any application, and are especially
-                interested in live applications with an established user base.</p>
-                <a class="session-link" href="https://easychair.org/conferences/?conf=sosy2027" rel="noopener" target="_blank">Submit a proposal on EasyChair</a></li>
+          </div>
+        </section>
+        <section class="sessions" id="sessions" inlist="" rel="schema:hasPart" resource="#sessions"><span id="call-for-sessions"></span>
+          <div class="container">
+            <div class="section-head reveal in">
+              <h2>Community <span class="hl">sessions</span> <span class="tag">Call closed</span></h2>
+              <p>The sessions below run on 11 and 12 May 2027, alongside the paper track. Each session runs its own call for contributions
+              on its own microsite, and we will link them here as they go live.</p>
+            </div>
+            <ul class="session-list reveal in">
+            <li class="session"><h3>Privacy</h3><span class="session-soon">Microsite coming soon</span></li>
+            <li class="session"><h3>Sovereignty</h3><span class="session-soon">Microsite coming soon</span></li>
+            <li class="session"><h3>Business Models</h3><span class="session-soon">Microsite coming soon</span></li>
+            <li class="session"><h3>Agents on Solid</h3><span class="session-soon">Microsite coming soon</span></li>
+            <li class="session"><h3>Law and Policy</h3><span class="session-soon">Microsite coming soon</span></li>
+            <li class="session"><h3>Solid User Experience</h3><span class="session-soon">Microsite coming soon</span></li>
+            <li class="session featured" id="applications-of-solid"><span class="tag now">Open for proposals</span><h3>Applications of Solid</h3>
+              <p>Live demos of applications built on Solid. We welcome any application, and are especially
+              interested in live applications with an established user base.</p>
+              <a class="session-link" href="https://easychair.org/conferences/?conf=sosy2027" rel="noopener" target="_blank">Submit a proposal on EasyChair</a></li>
+            </ul>
+            <div class="tutorials reveal in">
+              <h3>Tutorial room</h3>
+              <p>A dedicated room runs throughout both days for tutorials and hands-on sessions, open to walk-ins.
+              Details coming soon.</p>
+              <ul class="topics">
+                <li>Solid first steps: create a Pod</li>
+                <li>Pods on your Pi</li>
+                <li>Building a Solid application</li>
+                <li>A Solid-based social network</li>
               </ul>
-              <div class="tutorials reveal in">
-                <h3>Tutorial room</h3>
-                <p>A dedicated room runs throughout both days for tutorials and hands-on sessions, open to walk-ins.
-                Details coming soon.</p>
-                <ul class="topics">
-                  <li>Solid first steps: create a Pod</li>
-                  <li>Pods on your Pi</li>
-                  <li>Building a Solid application</li>
-                  <li>A Solid-based social network</li>
-                </ul>
-              </div>
             </div>
           </div>
         </section>
@@ -1726,7 +1728,7 @@
             </div>
           </div>
         </section>
-        <section class="dates sosy-grey" id="dates" inlist="" rel="schema:hasPart" resource="#dates">
+        <section class="dates" id="dates" inlist="" rel="schema:hasPart" resource="#dates">
           <div class="container">
             <div class="section-head reveal in">
               <h2>Key <span class="hl">dates</span></h2>
@@ -1762,7 +1764,7 @@
             <a class="sponsor-card no-logo reveal in" href="https://www.stadt.sg.ch/" rel="noopener" target="_blank"><span><span class="sponsor-name">City of St.Gallen</span><span class="sponsor-role">The host city of SoSy 27</span><span class="sponsor-link">stadt.sg.ch →</span></span></a>
           </div>
         </section>
-        <section class="faq sosy-grey" id="faq" inlist="" rel="schema:hasPart" resource="#faq">
+        <section class="faq" id="faq" inlist="" rel="schema:hasPart" resource="#faq">
           <div class="container">
             <div class="section-head reveal in">
               <h2>Frequently asked questions</h2>
@@ -1873,7 +1875,7 @@
             </div>
           </div>
         </section>
-        <section class="organisers sosy-grey" id="organisers" inlist="" rel="schema:hasPart" resource="#organisers">
+        <section class="organisers" id="organisers" inlist="" rel="schema:hasPart" resource="#organisers">
           <div class="container">
             <div class="section-head reveal in" id="committee">
               <h2>Organising <span class="hl">committee</span></h2>
