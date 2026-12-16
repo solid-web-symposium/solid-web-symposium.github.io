@@ -47,46 +47,60 @@ Digital sovereignty is the theme of the public Solid Open Day on 10 May 2027.
   tracks; community sessions; closing, awards, and handover to the next
   edition.
 
-## Call for Sessions (open)
+## Call for Papers (open)
 
-The Solid community is invited to propose sessions for 11 or 12 May 2027:
-https://sosy2027.org/#call-for-sessions
+Research papers on Solid and its ecosystem, with a special focus on digital
+sovereignty: https://sosy2027.org/#call-for-papers
+Full call: https://easychair.org/cfp/SoSy2027
 
-- **Format:** one or two 75-minute slots (more on request), in any form —
-  soliciting papers, talks, panel discussions, demos, tutorials, hands-on
-  workshops, hackathons. Session organisers choose the theme, confirm speakers
-  and gather contributions; the symposium organisers provide the room, coffee
-  breaks, lunch, a social event, and a programme of keynotes.
-- **Proposal:** max. three pages, any reasonable format, by email to
-  sosy@unisg.ch. Include title and abstract; (co-)organisers and affiliations;
-  prospective PC members if any; description with preliminary agenda and
-  potential speakers, and a preference for 11 or 12 May; relation to Solid,
-  intended audience, suitability for newcomers, and expected attendance; any
-  non-standard equipment needs.
-- **Deadline:** extended to 1 December 2026 (AoE), from 25 November 2026.
-  We received 13 proposals and several queries about an extension. Notifications on a rolling basis, by
-  4 December 2026 at the latest.
-- **Accepted sessions** set up their own landing page, linked from sosy2027.org.
-- **Topic suggestions:** Solid architecture; Solid and its users; agents on and
-  about Solid; legal aspects (data protection, governance); authoring tools;
-  open-source Solid projects; applications (industry, research, public
-  entities); business cases; medical personal data; self-publishing; data
-  spaces; digital wallets; security and privacy; evolving Web standards behind
-  Solid; any other Solid topic.
+- **Paper types:** full research papers (10–15 pages) and short papers (5–9
+  pages), excluding references; single-column CEUR-WS template; English.
+- **Review:** double-blind, at least three programme committee reviews.
+- **Proceedings:** open access with CEUR Workshop Proceedings. At least one author
+  of each accepted paper must register and present in person.
+- **Submit:** https://easychair.org/conferences/?conf=sosy2027
+- **Topics:** digital sovereignty; Solid architecture, protocols and Web
+  standards; identity, authentication and access control; security and privacy;
+  law and regulation; human-computer interaction; AI agents on and about Solid;
+  data spaces, digital wallets and verifiable credentials; personal health data;
+  applications; business models; self-publishing, authoring tools and open source;
+  evaluations and empirical studies; any other Solid topic.
+- Work that fits a community session can be submitted there instead, and papers
+  not accepted to the research track are welcome at a session whose theme fits.
+- **Questions:** sosy2027@easychair.org
+
+## Community sessions (Call for Sessions closed)
+
+The Call for Sessions closed on 1 December 2026 with 14 proposals. Accepted
+sessions, each running its own call for contributions on a microsite linked from
+https://sosy2027.org/#sessions as it goes live: Privacy; Sovereignty; Business
+Models; Agents on Solid; Law and Policy; Solid User Experience.
+
+A tutorial room runs throughout both days, open to walk-ins: Solid first steps
+(create a Pod); Pods on your Pi; building a Solid application; a Solid-based
+social network.
+
+## Applications of Solid (proposals open)
+
+Live demos of applications built on Solid. Any application is welcome, especially
+live applications with an established user base. Proposals through
+https://easychair.org/conferences/?conf=sosy2027 (Applications of Solid track) by 1 March 2027 (AoE).
 
 ## Key dates
 
-- **Open now** — Call for Sessions
-- **1 Dec 2026** — session proposal deadline (AoE, extended from 25 Nov)
-- **4 Dec 2026** — session notifications, at the latest
-- **Autumn 2026** — call for contributions opens (papers, posters, demos)
-- **Feb 2027** — submission deadline
-- **Mar 2027** — notifications to authors
-- **Mar 2027** — registration opens
+- **Open now** — Call for Papers; Applications of Solid proposals
+- **1 Dec 2026** — Call for Sessions closed
+- **1 Feb 2027** — paper submission deadline (AoE)
+- **1 Mar 2027** — Applications of Solid proposals due (AoE)
+- **11 Mar 2027** — notifications to paper authors
+- **Dec 2026** — call for posters and demos opens (separate, non-archival call)
+- **Mar 2027** — poster and demo submissions due
+- **Mar 2027** — registration opens; early registration until 25 Mar 2027
+- **12 Apr 2027** — camera-ready papers due
 - **10–12 May 2027** — Solid Symposium 2027
 
-The Call for Sessions dates are fixed; the remaining dates are indicative and
-are fixed as each call is published.
+Paper and Applications of Solid dates are fixed; poster and registration dates
+are indicative.
 
 ## Sponsors
 
@@ -98,7 +112,7 @@ Organisations interested in sponsoring can write to sosy@unisg.ch.
 
 ## Not yet announced
 
-Keynote speakers, the session line-up, further sponsors, the registration fee
+Keynote speakers, the session schedule and organisers, further sponsors, the registration fee
 amount (participants will pay a fee covering food and beverages), and
 the evening-event venue are not yet decided and are deliberately absent from
 the site. Do not infer them.
@@ -110,4 +124,4 @@ the site. Do not infer them.
 - SoSy 24 — https://events.vito.be/sosy2024
 - SoSy 23 — https://solid.ti.rw.fau.de/public/2023/solid-symposium/
 
-Last updated: 2026-10-11
+Last updated: 2026-12-16

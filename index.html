@@ -530,6 +530,63 @@
     .sosy .call-cta-note { margin-top: var(--sosy-u); font-size: var(--sosy-s-small); text-align: center; color: var(--sosy-panel-quiet) }
 
     .call-topics { margin-top: calc(4 * var(--sosy-u)) }
+
+    /* sessions: accepted sessions as panels under the three days; microsite links appear as they go live */
+    .sessions { margin-top: calc(10 * var(--sosy-u)) }
+    .session-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: calc(1.6 * var(--sosy-u))
+    }
+
+    .session {
+      --sosy-fg: var(--sosy-panel-fg);
+      --sosy-body: var(--sosy-panel-body);
+      display: flex;
+      flex-direction: column;
+      gap: var(--sosy-u);
+      padding: calc(2.2 * var(--sosy-u));
+      background: var(--sosy-panel);
+      border-radius: var(--sosy-radius)
+    }
+
+    .sosy .session h3 { margin: 0 }
+    .sosy .session p { margin: 0; color: var(--sosy-body) }
+    .sosy .session-soon { margin-top: auto; font-size: var(--sosy-s-small); font-weight: 700; color: var(--sosy-label) }
+
+    .session-link {
+      margin-top: auto;
+      align-self: flex-start;
+      padding: 10px 16px;
+      border-radius: var(--sosy-radius);
+      background: var(--sosy-purple);
+      color: #fff;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background .2s ease
+    }
+
+    .session-link:hover { background: var(--sosy-purple-strong) }
+
+    .session.featured {
+      --sosy-fg: var(--sosy-inv-fg);
+      --sosy-body: var(--sosy-inv-fg);
+      --sosy-label: var(--sosy-inv-fg);
+      grid-column: 1 / -1;
+      background: var(--sosy-inv);
+      color: var(--sosy-inv-fg)
+    }
+
+    .session.featured .session-link { background: #fff; color: var(--sosy-purple) }
+    .session.featured .session-link:hover { background: var(--sosy-wm) }
+    .session .tag { margin-left: 0; align-self: flex-start }
+    .session.featured .tag.now { background: #fff; color: var(--sosy-purple) }
+
+    .sosy .tutorials { margin-top: calc(4 * var(--sosy-u)) }
+    .sosy .tutorials p { margin-top: var(--sosy-u); max-width: 64ch }
     .topics { list-style: none; margin: calc(1.6 * var(--sosy-u)) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--sosy-u) }
 
     .sosy .topics li {
@@ -877,6 +934,7 @@
       .container { padding: 0 calc(2.5 * var(--sosy-u)) }
       section { padding: calc(8 * var(--sosy-u)) 0 }
       .orga-grid, .days, .qa, .about-grid, .call-grid { grid-template-columns: 1fr }
+      .session-list { grid-template-columns: repeat(2, minmax(0, 1fr)) }
       .people { grid-template-columns: repeat(2, minmax(0, 1fr)) }
       .call-grid { gap: calc(4 * var(--sosy-u)) }
       .call-aside { position: static }
@@ -899,6 +957,7 @@
       .sponsor-card { grid-template-columns: 1fr; gap: calc(2.5 * var(--sosy-u)); padding: calc(2.5 * var(--sosy-u)) }
       .sponsor-logo { width: 200px }
       .facts li { grid-template-columns: 1fr; gap: 4px }
+      .session-list { grid-template-columns: 1fr }
       .people { grid-template-columns: 1fr }
       .foot { flex-direction: column; align-items: flex-start }
       .foot .links { flex-wrap: wrap; gap: 16px 22px }
@@ -939,7 +998,7 @@
               "height": 1080
             },
             "inLanguage": "en",
-            "dateModified": "2026-12-11",
+            "dateModified": "2026-12-16",
             "speakable": {
               "@type": "SpeakableSpecification",
               "cssSelector": [
@@ -1411,15 +1470,15 @@
                 "name": "How can I submit a paper, poster, or demo?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "The call for contributions opens in autumn 2026. The submission deadline is in February 2027 and authors are notified in March 2027. Subscribe to the newsletter to be told when the call is published — the exact dates are fixed when the call goes out."
+                  "text": "The Call for Papers is open until 1 February 2027 (AoE): full papers of 10 to 15 pages and short papers of 5 to 9 pages, submitted through EasyChair (https://easychair.org/conferences/?conf=sosy2027) for double-blind review. To present an application built on Solid, submit an Applications of Solid proposal by 1 March 2027. A separate, non-archival call for posters and demos opens in December 2026 — subscribe to the newsletter to be told when it is live."
                 }
               },
               {
                 "@type": "Question",
-                "name": "How do I propose a session or workshop?",
+                "name": "Can I still propose a session or workshop?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "The Call for Sessions is open until 1 December 2026 (AoE) — the deadline has been extended from 25 November. Sessions fill one or two 75-minute slots on 11 or 12 May 2027 and can take any form — paper sessions, talks, panels, tutorials, or hands-on workshops. Email a proposal of up to three pages to sosy@unisg.ch; notifications are sent on a rolling basis, by 4 December 2026 at the latest."
+                  "text": "The Call for Sessions closed on 1 December 2026, and we received 14 proposals. The accepted community sessions each run their own call for contributions, so you can still take part by submitting to a session once its microsite is live."
                 }
               },
               {
@@ -1427,7 +1486,7 @@
                 "name": "When does registration open?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Registration is expected to open in March 2027. Dates beyond the first call are indicative and are fixed as each call is published."
+                  "text": "Registration is expected to open in March 2027, with early registration until 25 March 2027."
                 }
               },
               {
@@ -1468,7 +1527,7 @@
       <div class="container nav-inner"><a class="brand" href="#top"><span class="brand-mark"><img alt="" class="light" src="assets/sosy27-logo-SAE-standalone-light.svg" /><img alt="" class="dark" src="assets/sosy27-logo-SAE-standalone-navy.svg" /></span>SoSy 27</a> <button aria-controls="nav-menu" aria-expanded="false" aria-label="Menu" class="nav-toggle" type="button"><svg aria-hidden="true" height="24" viewBox="0 0 24 24" width="24"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" /></svg></button>
         <div class="nav-menu" id="nav-menu">
           <details name="nav"><summary>Call for Participation</summary>
-            <div class="nav-sub"><a href="#call-for-sessions">Call for Sessions</a> <a href="#dates">Key dates</a></div>
+            <div class="nav-sub"><a href="#call-for-papers">Call for Papers</a> <a href="#sessions">Sessions</a> <a href="#applications-of-solid">Applications of Solid</a> <a href="#dates">Key dates</a></div>
           </details>
           <a href="#programme">Programme</a> <a href="#sponsors">Sponsors</a> <a href="#faq">FAQ</a> <a href="#organisers">Organisers</a>
         </div>
@@ -1506,7 +1565,8 @@
               <h1 property="schema:name">The 5th <span class="hl">Solid Symposium</span> <span class="small" rel="schema:location" resource="#hsg-square">St.Gallen, Switzerland<span aria-hidden="true" class="sep"> · </span> <span class="when"><time datatype="xsd:date" datetime="2027-05-11" property="schema:startDate">11</time> &amp; <time datatype="xsd:date" datetime="2027-05-12" property="schema:endDate">12 May 2027</time></span></span></h1>
               <p class="hero-lede">After Nuremberg, Leuven, Leiden, and London, the annual international conference on <strong>Solid</strong> is coming to St.Gallen, Switzerland. Solid is the open Web specification that keeps your data in a Pod you control — and lets you decide which apps may use it.</p>
               <a class="hero-openday" href="#programme"><span class="k">Solid Open Day</span> <span>Digital sovereignty, open to the public — <time datetime="2027-05-10">Mon 10 May 2027</time></span></a>
-              <a class="hero-openday" href="#call-for-sessions"><span class="k">Call for Sessions</span> <span>Propose a workshop, tutorial, or panel — deadline extended to <time datetime="2026-12-01">1 Dec 2026</time></span></a>
+              <a class="hero-openday" href="#call-for-papers"><span class="k">Call for Papers</span> <span>Research papers on Solid and digital sovereignty — submit by <time datetime="2027-02-01">1 Feb 2027</time></span></a>
+              <a class="hero-openday" href="#applications-of-solid"><span class="k">Applications of Solid</span> <span>Present an application built on Solid — proposals by <time datetime="2027-03-01">1 Mar 2027</time></span></a>
               <div class="hero-sponsors"><span>Sponsored by</span> <a href="https://www.muze.nl/" rel="noopener" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/muze-logo-white.png" /><img alt="Muze" height="66" src="assets/muze-logo.png" width="260" /></picture></a> <a href="https://www.informatics-foundation.ch/" rel="noopener" target="_blank"><img alt="Informatik Stiftung Schweiz" class="plate tall" height="175" src="assets/informatik-stiftung-schweiz-logo.png" width="601" /></a> <a href="https://www.unisg.ch/" rel="noopener" target="_blank"><img alt="University of St.Gallen" class="plate" height="250" src="assets/hsg-logo.png" width="1200" /></a></div>
             </div>
           </div>
@@ -1558,7 +1618,7 @@
                   <li>Keynote</li>
                   <li>Peer-reviewed papers, two parallel tracks</li>
                   <li>Poster and demo lightning talks</li>
-                  <li><a href="#call-for-sessions">Community Sessions</a></li>
+                  <li><a href="#sessions">Community Sessions</a></li>
                   <li>Hackathon pitches and award</li>
                   <li>Evening event</li>
                 </ul>
@@ -1572,87 +1632,94 @@
                 <ul class="day-items">
                   <li>Keynote</li>
                   <li>Peer-reviewed papers, two parallel tracks</li>
-                  <li><a href="#call-for-sessions">Community Sessions</a></li>
+                  <li><a href="#sessions">Community Sessions</a></li>
                   <li>Closing, awards, and handover to the next edition</li>
                 </ul>
               </li>
             </ol>
+            <div class="sessions" id="sessions"><span id="call-for-sessions"></span>
+              <div class="section-head reveal in">
+                <h2>Community <span class="hl">sessions</span> <span class="tag">Call closed</span></h2>
+                <p>The sessions below run on 11 and 12 May 2027, alongside the paper track. Each session runs its own call for contributions
+                on its own microsite, and we will link them here as they go live.</p>
+              </div>
+              <ul class="session-list reveal in">
+              <li class="session"><h3>Privacy</h3><span class="session-soon">Microsite coming soon</span></li>
+              <li class="session"><h3>Sovereignty</h3><span class="session-soon">Microsite coming soon</span></li>
+              <li class="session"><h3>Business Models</h3><span class="session-soon">Microsite coming soon</span></li>
+              <li class="session"><h3>Agents on Solid</h3><span class="session-soon">Microsite coming soon</span></li>
+              <li class="session"><h3>Law and Policy</h3><span class="session-soon">Microsite coming soon</span></li>
+              <li class="session"><h3>Solid User Experience</h3><span class="session-soon">Microsite coming soon</span></li>
+              <li class="session featured" id="applications-of-solid"><span class="tag now">Open for proposals</span><h3>Applications of Solid</h3>
+                <p>Live demos of applications built on Solid. We welcome any application, and are especially
+                interested in live applications with an established user base.</p>
+                <a class="session-link" href="https://easychair.org/conferences/?conf=sosy2027" rel="noopener" target="_blank">Submit a proposal on EasyChair</a></li>
+              </ul>
+              <div class="tutorials reveal in">
+                <h3>Tutorial room</h3>
+                <p>A dedicated room runs throughout both days for tutorials and hands-on sessions, open to walk-ins.
+                Details coming soon.</p>
+                <ul class="topics">
+                  <li>Solid first steps: create a Pod</li>
+                  <li>Pods on your Pi</li>
+                  <li>Building a Solid application</li>
+                  <li>A Solid-based social network</li>
+                </ul>
+              </div>
+            </div>
           </div>
         </section>
-        <section class="call" id="call-for-sessions" inlist="" rel="schema:hasPart" resource="#call-for-sessions">
+        <section class="call" id="call-for-papers" inlist="" rel="schema:hasPart" resource="#call-for-papers">
           <div class="container">
             <div class="section-head reveal in">
-              <h2 property="schema:name">Call for <span class="hl">Sessions</span> <span class="tag now">Extended to 1 Dec 2026</span></h2>
-              <p class="lead" property="schema:description">Help shape the programme of SoSy 27. The core of the Solid
-              Symposium has always been the Solid community proposing engaging, professional sessions — we invite
-              you to propose one for 11 or 12 May 2027.</p>
+              <h2 property="schema:name">Call for <span class="hl">Papers</span> <span class="tag now">Open</span></h2>
+              <p class="lead" property="schema:description">SoSy 27 invites research papers on Solid and its
+              ecosystem, with a special focus on digital sovereignty. Making Solid work in practice needs
+              technical, legal, economic and human-centred research, and we welcome all of them.</p>
             </div>
             <div class="call-grid">
               <div class="call-body reveal in">
-                <p class="call-extended"><strong>Deadline extended to <time datetime="2026-12-01">1 December 2026</time>.</strong>
-                We have received 13 session proposals so far — thank you! We have also received several queries
-                about extending the deadline, which is why we have done so.</p>
-                <p>SoSy 27 is a platform for the state of the art of Solid, its mission, and its technology: visions
-                for the future, the latest research insights, and updates on tools, success stories, and current
-                developments. It aims to offer something for everyone — Solid newcomers, researchers, open-source
-                developers, industry, and society as a whole.</p>
-                <p>As a session organiser you choose the theme and the format: soliciting papers, talks, panel
-                discussions, demos, tutorials, hands-on workshops, or anything else that serves your goals. You
-                confirm speakers, gather contributions such as papers or presentations, and work with the
-                organising team on whatever makes your session a success. We will support you.</p>
-                <h3>What to include in your proposal</h3>
-                <p class="call-note">Max. three pages, any reasonable format</p>
+                <p>We invite two kinds of paper:</p>
                 <ul class="dots">
-                  <li>The title and a short abstract of the session, to be published online.</li>
-                  <li>The (co-)organisers and their affiliations, to be published online, plus contact details
-                  shared only with the symposium organisers for practical arrangements.</li>
-                  <li>Names of prospective programme committee members, if your session has one.</li>
-                  <li>A description of the session with a preliminary agenda and, where appropriate, potential
-                  speakers — and whether you prefer to run it on 11 or 12 May.</li>
-                  <li>How the session relates to Solid and what attendees will gain from it; the audience it suits
-                  best (industry, research, policy, …); whether it is particularly suited to Solid newcomers; and
-                  how many attendees you expect.</li>
-                  <li>Any non-standard equipment, or anything else you would like to tell us. Feel free to be
-                  creative — a hands-on workshop, a double-length session, or a hackathon are all welcome.</li>
+                  <li><strong>Full research papers</strong>, 10 to 15 pages excluding references, reporting mature
+                  work with a clear contribution and evaluation.</li>
+                  <li><strong>Short papers</strong>, 5 to 9 pages excluding references, covering early results,
+                  position papers, and system or resource descriptions.</li>
                 </ul>
-                <h3>What the symposium provides</h3>
-                <p>Session organisers are responsible for their own session and are supported by the symposium
-                organisers, who provide the room and setting, coffee breaks, lunch, and a social event, alongside a
-                broader programme of keynotes. Participants pay a registration fee covering food and beverages
-                during the symposium.</p>
-                <p>Accepted sessions can start planning as soon as they are accepted. Each session sets up its own
-                landing page, with its own tools and design, which is linked from this site — tell us if you need
-                support.</p>
+                <p>If your work fits the theme of one of the <a href="#sessions">community sessions</a>, you can
+                submit it there instead. And if your paper is not accepted to the research track, you are welcome
+                to submit it to a session whose theme fits.</p>
+                <p>Questions about papers go to the academic programme chairs at
+                <a href="mailto:sosy2027@easychair.org">sosy2027@easychair.org</a>.</p>
               </div>
-              <aside aria-label="Call for Sessions at a glance" class="call-aside reveal in">
+              <aside aria-label="Call for Papers at a glance" class="call-aside reveal in">
                 <dl>
-                  <div><dt>Format</dt><dd>One or two 75-minute slots<small>Need more? Get in touch.</small></dd></div>
-                  <div><dt>When</dt><dd><time datetime="2027-05-11">Tue 11</time> or <time datetime="2027-05-12">Wed 12 May 2027</time></dd></div>
-                  <div><dt>Proposal deadline</dt><dd><time datetime="2026-12-01">1 December 2026</time><small><abbr title="Anywhere on Earth">AoE</abbr> · extended from <del><time datetime="2026-11-25">25 November</time></del></small></dd></div>
-                  <div><dt>Notification</dt><dd>On a rolling basis<small>by <time datetime="2026-12-04">4 December 2026</time> at the latest</small></dd></div>
+                  <div><dt>Paper types</dt><dd>Full papers and short papers<small>10–15 and 5–9 pages, excluding references</small></dd></div>
+                  <div><dt>Submission deadline</dt><dd><time datetime="2027-02-01">1 February 2027</time><small>23:59 <abbr title="Anywhere on Earth">AoE</abbr></small></dd></div>
+                  <div><dt>Notification</dt><dd>By <time datetime="2027-03-11">11 March 2027</time></dd></div>
+                  <div><dt>Camera-ready</dt><dd><time datetime="2027-04-12">12 April 2027</time></dd></div>
                 </dl>
-                <a class="call-cta" href="mailto:sosy@unisg.ch?subject=SoSy%2027%20session%20proposal">Email your proposal</a>
-                <p class="call-cta-note">Send it to <a href="mailto:sosy@unisg.ch?subject=SoSy%2027%20session%20proposal">sosy@unisg.ch</a></p>
+                <a class="call-cta" href="https://easychair.org/conferences/?conf=sosy2027" rel="noopener" target="_blank">Submit on EasyChair</a>
+                <p class="call-cta-note">Read the <a href="https://easychair.org/cfp/SoSy2027" rel="noopener" target="_blank">full call for papers</a></p>
               </aside>
             </div>
             <div class="call-topics reveal in">
-              <h3>Topic suggestions</h3>
+              <h3>Topics of interest</h3>
               <ul class="topics">
-                <li>Solid architecture</li>
-                <li>Solid and its users <span class="eg">e.g. human-centric design, adoption</span></li>
-                <li>Agents on and about Solid</li>
-                <li>Legal aspects <span class="eg">e.g. data protection, governance</span></li>
-                <li>Authoring tools for Solid</li>
-                <li>Open-source Solid projects</li>
-                <li>Applications <span class="eg">e.g. industry, research, public entities</span></li>
-                <li>Business cases for Solid</li>
-                <li>Medical personal data in Solid</li>
-                <li>Self-publishing via Solid</li>
-                <li>Data spaces and Solid</li>
-                <li>Digital wallets and Solid</li>
+                <li>Digital sovereignty <span class="eg">individuals, organisations, public sector</span></li>
+                <li>Solid architecture and protocols <span class="eg">and the Web standards behind them</span></li>
+                <li>Identity, authentication and access control</li>
                 <li>Security and privacy</li>
-                <li>Evolving Web standards behind Solid</li>
-                <li class="open">Any other Solid topic — bring it in!</li>
+                <li>Law and regulation <span class="eg">e.g. data protection, data governance</span></li>
+                <li>Human-computer interaction <span class="eg">e.g. human-centred design, usability, adoption</span></li>
+                <li>AI agents on and about Solid</li>
+                <li>Data spaces, digital wallets and verifiable credentials</li>
+                <li>Personal health and medical data</li>
+                <li>Applications <span class="eg">industry, research, public bodies</span></li>
+                <li>Business models and economics</li>
+                <li>Self-publishing, authoring tools and open source</li>
+                <li>Evaluations, benchmarks and empirical studies</li>
+                <li class="open">Any other Solid topic</li>
               </ul>
             </div>
           </div>
@@ -1663,18 +1730,21 @@
               <h2>Key <span class="hl">dates</span></h2>
             </div>
             <ul class="facts reveal in">
-              <li><span class="k">Now</span><span class="v-val"><a href="#call-for-sessions">Call for Sessions</a> <span class="tag now">Open</span></span></li>
-              <li><span class="k">1 Dec 2026</span><span class="v-val">Session proposal deadline (AoE) <span class="tag now">Extended</span></span></li>
-              <li><span class="k">4 Dec 2026</span><span class="v-val">Session notifications, at the latest</span></li>
-              <li><span class="k">Autumn 2026</span><span class="v-val">Call for contributions — papers, posters, and demos</span></li>
-              <li><span class="k">Feb 2027</span><span class="v-val">Submission deadline</span></li>
-              <li><span class="k">Mar 2027</span><span class="v-val">Notifications to authors</span></li>
-              <li><span class="k">Mar 2027</span><span class="v-val">Registration opens</span></li>
+              <li><span class="k">Now</span><span class="v-val"><a href="#call-for-papers">Call for Papers</a> <span class="tag now">Open</span></span></li>
+              <li><span class="k">Now</span><span class="v-val"><a href="#applications-of-solid">Applications of Solid</a> proposals <span class="tag now">Open</span></span></li>
+              <li><span class="k">Dec 2026</span><span class="v-val">Call for posters and demos opens</span></li>
+              <li><span class="k">1 Feb 2027</span><span class="v-val">Paper submission deadline (AoE)</span></li>
+              <li><span class="k">1 Mar 2027</span><span class="v-val">Applications of Solid proposals due (AoE)</span></li>
+              <li><span class="k">11 Mar 2027</span><span class="v-val">Notifications to paper authors</span></li>
+              <li><span class="k">Mar 2027</span><span class="v-val">Poster and demo submissions due</span></li>
+              <li><span class="k">Mar 2027</span><span class="v-val">Registration opens, with early registration until 25 March</span></li>
+              <li><span class="k">12 Apr 2027</span><span class="v-val">Camera-ready papers due</span></li>
               <li><span class="k">10–12 May 2027</span><span class="v-val">Solid Symposium 2027</span></li>
             </ul>
-            <p class="dates-note reveal in">The Call for Sessions dates are fixed. The remaining dates are
-            indicative and will be fixed when each call is published — <a href="#signup">subscribe to the
-            newsletter</a> to be told the moment the call for contributions opens.</p>
+            <p class="dates-note reveal in">Paper and Applications of Solid dates are fixed; the Call for Sessions
+            closed on 1 December 2026. Each session sets its own dates on its microsite. Poster and registration
+            dates are indicative — <a href="#signup">subscribe to the newsletter</a> to be told when the call for
+            posters and demos opens.</p>
           </div>
         </section>
         <section class="sponsors" id="sponsors" inlist="" rel="schema:hasPart" resource="#sponsors">
@@ -1733,22 +1803,24 @@
               </div>
               <div class="qa-item">
                 <h3>How can I submit a paper, poster, or demo?</h3>
-                <p>The call for contributions opens in autumn 2026. The submission deadline is in February
-                2027 and authors are notified in March 2027. <a href="#signup">Subscribe to the newsletter</a>
-                to be told when the call is published — the exact dates are fixed when the call goes out.</p>
+                <p>The <a href="#call-for-papers">Call for Papers</a> is open until 1 February 2027 (AoE): full
+                papers of 10 to 15 pages and short papers of 5 to 9 pages, submitted through
+                <a href="https://easychair.org/conferences/?conf=sosy2027" rel="noopener" target="_blank">EasyChair</a>
+                for double-blind review. To present an application built on Solid, submit an
+                <a href="#applications-of-solid">Applications of Solid</a> proposal by 1 March 2027. A separate, non-archival
+                call for posters and demos opens in December 2026 — <a href="#signup">subscribe to the newsletter</a>
+                to be told when it is live.</p>
               </div>
               <div class="qa-item">
-                <h3>How do I propose a session or workshop?</h3>
-                <p>The <a href="#call-for-sessions">Call for Sessions</a> is open until 1 December 2026 (AoE) — the deadline has been extended from 25 November.
-                Sessions fill one or two 75-minute slots on 11 or 12 May 2027 and can take any form — paper
-                sessions, talks, panels, tutorials, or hands-on workshops. Email a proposal of up to three pages to
-                <a href="mailto:sosy@unisg.ch?subject=SoSy%2027%20session%20proposal">sosy@unisg.ch</a>; notifications are sent on a rolling basis, by 4 December 2026
-                at the latest.</p>
+                <h3>Can I still propose a session or workshop?</h3>
+                <p>The Call for Sessions closed on 1 December 2026, and we received 14 proposals. The accepted
+                <a href="#sessions">community sessions</a> each run their own call for contributions, so you can
+                still take part by submitting to a session once its microsite is live.</p>
               </div>
               <div class="qa-item">
                 <h3>When does registration open?</h3>
-                <p>Registration is expected to open in March 2027. Dates beyond the first call are indicative and
-                are fixed as each call is published.</p>
+                <p>Registration is expected to open in March 2027, with early registration until 25 March
+                2027.</p>
               </div>
               <div class="qa-item">
                 <h3>Where were the previous Solid Symposia held?</h3>
@@ -1820,8 +1892,8 @@
               <div class="committee-group">
                 <h3>Academic programme</h3>
                 <ul class="people">
-                  <li class="person"><span aria-hidden="true" class="person-face">JW</span><span class="person-who"><span class="person-name">Jesse Wright</span><span class="person-role">Open Data Institute</span></span></li>
-                  <li class="person"><span aria-hidden="true" class="person-face">CB</span><span class="person-who"><span class="person-name">Christoph Braun</span><span class="person-role">Karlsruhe Institute of Technology</span></span></li>
+                  <li class="person"><span class="person-face"><img alt="" loading="lazy" src="https://www.cs.ox.ac.uk/files/14383//63333554.jpeg" /></span><span class="person-who"><span class="person-name">Jesse Wright</span><span class="person-role">Open Data Institute</span></span></li>
+                  <li class="person"><span class="person-face"><img alt="" loading="lazy" src="https://avatars.githubusercontent.com/u/25323625" style="transform: scale(1.8); transform-origin: 49% 22%" /></span><span class="person-who"><span class="person-name">Christoph Braun</span><span class="person-role">Karlsruhe Institute of Technology</span></span></li>
                 </ul>
               </div>
               <div class="committee-group">
@@ -1864,7 +1936,7 @@
       </div>
       <div class="container">
         <p class="foot-sponsors">Sponsored by <a href="https://www.muze.nl/" rel="noopener" target="_blank">Muze</a>, the <a href="https://www.informatics-foundation.ch/" rel="noopener" target="_blank">Informatik Stiftung Schweiz</a>, the <a href="https://www.unisg.ch/" rel="noopener" target="_blank">University of St.Gallen</a>, and the <a href="https://www.stadt.sg.ch/" rel="noopener" target="_blank">City of St.Gallen</a></p>
-        <p class="foot-updated">Page updated <time datetime="2026-12-11" property="schema:dateModified">11 December 2026</time></p>
+        <p class="foot-updated">Page updated <time datetime="2026-12-16" property="schema:dateModified">16 December 2026</time></p>
         <p class="foot-analytics">We measure visits with <a href="https://www.goatcounter.com/" rel="noopener" target="_blank">GoatCounter</a>: cookieless and anonymous, storing no personal data and saving nothing on your device.</p>
       </div>
     </footer>
