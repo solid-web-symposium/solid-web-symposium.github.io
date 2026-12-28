@@ -56,8 +56,9 @@ Full call: https://easychair.org/cfp/SoSy2027
 - **Paper types:** full research papers (10–15 pages) and short papers (5–9
   pages), excluding references; single-column CEUR-WS template; English.
 - **Review:** double-blind, at least three programme committee reviews.
-- **Proceedings:** open access with CEUR Workshop Proceedings. At least one author
-  of each accepted paper must register and present in person.
+- **Proceedings:** open access; they shall be submitted to CEUR-WS.org for online
+  publication. At least one author of each accepted paper must register and present
+  in person.
 - **Submit:** https://easychair.org/conferences/?conf=sosy2027
 - **Topics:** digital sovereignty; Solid architecture, protocols and Web
   standards; identity, authentication and access control; security and privacy;
